@@ -913,7 +913,7 @@ SOFTWARE.
     "<Gal>" : [["Gal"], n(1e-2), "acceleration", ["<meter>"], ["<second>","<second>"]],
 
     /* temperature_difference */
-    "<kelvin>" : [["degK","kelvin"], n(1.0), "temperature", ["<kelvin>"]],
+    "<kelvin>" : [["degK","kelvin","K"], n(1.0), "temperature", ["<kelvin>"]],
     "<celsius>" : [["degC","celsius","celsius","centigrade"], n(1.0), "temperature", ["<kelvin>"]],
     "<fahrenheit>" : [["degF","fahrenheit"], div(n(5), n(9)), "temperature", ["<kelvin>"]],
     "<rankine>" : [["degR","rankine"], div(n(5), n(9)), "temperature", ["<kelvin>"]],

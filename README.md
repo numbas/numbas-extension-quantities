@@ -574,7 +574,7 @@ The [prefixes](#prefixes) can be written to the left of any other unit, to chang
 
 ### temperature
 
-* degK, kelvin
+* K, degK, kelvin
 * celsius, celsius, centigrade, degC
 * degF, fahrenheit
 * degR, rankine

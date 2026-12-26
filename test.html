@@ -131,6 +131,8 @@
                 produces('units_numerator(qty(1,"kg*cm^2/s^2"))','[ "kilogram", "centi", "meter", "centi", "meter" ]');
                 produces('units_denominator(qty(1,"m^2/s^2"))','[ "second", "second" ]');
                 produces('units(qty(23,"m^2/s"))','quantity(1, "m^2/s")');
+                produces('string(qty(1,"K"))','"1 K"');
+                produces('units(qty("J/s/K"))','quantity(1, "J/s*degK")');
                 produces('units(qty("J/s/degK"))','quantity(1, "J/s*degK")');
                 produces('units_string(qty("kg*cm^2/s^2"))','"kg⋅cm²/s²"');
                 produces('plain_units_string(qty("kg*cm^2/s^2"))','"kg*cm^2/s^2"');
